@@ -1,0 +1,29 @@
+[33mcommit 3db0f5250720ffa13955f49472142bb31e5d5ce8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeat/aiml-W1-pranesh[m[33m)[m
+Author: PraneshKrishnaPrabhu <pareshrama96@gmail.com>
+Date:   Tue Dec 8 15:22:57 2026 +0530
+
+    Pandas data manipulation filter,group by, merging, pivoting using indian dataset
+
+[33mcommit 017b84c276795fd06a5af761eff760b1a388daaa[m
+Author: PraneshKrishnaPrabhu <pareshrama96@gmail.com>
+Date:   Tue Dec 8 15:06:24 2026 +0530
+
+    Pandas data manipulation using indian food delivery csv dataset
+
+[33mcommit ba3057dd1de811884bf9da499ac2ce1dd77376cd[m[33m ([m[1;31morigin/feat/aiml-W1-pranesh[m[33m)[m
+Author: PraneshKrishnaPrabhu <pareshrama96@gmail.com>
+Date:   Mon Dec 7 20:18:40 2026 +0530
+
+    Feat: added images of proof in readme
+
+[33mcommit e695d10c0c4b78c716925d1f960d4c013aa4f20b[m
+Author: PraneshKrishnaPrabhu <pareshrama96@gmail.com>
+Date:   Mon Dec 7 20:11:07 2026 +0530
+
+    Added readme file and small changes in numpy fundamentals
+
+[33mcommit b88b1a79aff21da754820711e7e9bcbf78d55694[m
+Author: PraneshKrishnaPrabhu <pareshrama96@gmail.com>
+Date:   Mon Dec 7 20:02:47 2026 +0530
+
+    feat: numpy fundamentals — array ops and statistics
