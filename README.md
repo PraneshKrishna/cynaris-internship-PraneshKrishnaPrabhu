@@ -3,3 +3,7 @@ Python fundamentals - practiced numpy basics, vectorized operations, broadcastin
 
 WEEK 1 DAY 2:
 Pandas Data Manipulation - practiced panda basics, groupby, filtering, pivot, csv exporting of file and parquet. Documentation done here
+
+WEEK 1 DAY 3:
+Pandas Data Cleaning - practiced pandas dataframe data cleaning using panda library to handle NaN values and also lambda functions and outliers
+
